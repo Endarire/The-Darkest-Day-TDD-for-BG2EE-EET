@@ -6,7 +6,7 @@ Thankee to Claude AI for tremendous help in finding and fixing bugs!  Alleluia!
 
 # The Darkest Day change log
 
-## v2.7.0 alpha (maintenance 2026-12-09d): no console needed at Mary's door and Orgoth's Tower, Eshpurta reward, Kuiriel, large portraits, Group Warp
+## v2.7.0 (maintenance 2026-12-09d): no console needed at Mary's door and Orgoth's Tower, Eshpurta reward, Kuiriel, large portraits, Group Warp
 - Fix: the door from ARPO10 to Mary Magus's tower (DOOR0153, to MM5102) now opens once Mary's quest is done (tz_TDD_Complete), so you no longer need the console to leave. The old script line was commented out.
 - Fix: Orgoth's Tower (DD7001-DD7004) gives the wardstones KEYOR and KEYOR2 back to Player1 if the party has lost one, so the warded doors can no longer shut you in.
 - Fix: the Captain of Eshpurta (DDCAPT01) now pays only after all the beasts around the fortress are dead (4 yuan-ti, 2 frost giants and the 6 trolls), tracked by the new global tz_dd2300_beasts. Before, one kill was enough. Old saves where some of them are gone count as done (a creature that no longer exists counts as dead). Each kind also counts as done when no hostile creature of its race (troll, yuan-ti, giant) is left in DD2300, so a beast that is charmed for good, recruited, petrified, imprisoned or replaced by another mod cannot hold the quest up; and two days after giving the job the Captain calls the hunt over anyway (new line @16 in all eight languages).
