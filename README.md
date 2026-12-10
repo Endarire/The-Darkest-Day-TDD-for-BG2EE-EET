@@ -1,4 +1,4 @@
-# The Darkest Day Mod for BG2EE & EET
+# The Darkest Day Mod for oBG2, BG2EE, and EET
 
 Many thanks to those who have worked on this mod before me, such as Weigo, whose update was the basis of this version.
 
